@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.apitube/news",
   "title": "APITube News",
-  "description": "Real-time news search across 500,000+ sources in 60+ languages with sentiment and entities.",
+  "description": "Real-time news search across 300,000+ sources in 60+ languages with sentiment and entities.",
   "version": "1.0.1",
   "websiteUrl": "https://docs.apitube.io/platform/news-api/ai/mcp-server",
   "repository": {
