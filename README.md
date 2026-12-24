@@ -33,6 +33,8 @@
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-apitube-news-api-mcp-e01ad981/badge.svg)](https://www.tensorblock.co/mcp/servers/github-apitube-news-api-mcp-e01ad981)
+
 ---
 
 ## Overview
